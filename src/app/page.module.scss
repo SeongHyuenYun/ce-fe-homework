@@ -1,0 +1,38 @@
+.page {
+    padding: 20px;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.imageWrapper {
+    position: relative;
+    aspect-ratio: 2 / 1;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.imageWrapper:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 768px) {
+    .images {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .page {
+        padding: 15px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .images {
+        gap: 15px;
+    }
+}
